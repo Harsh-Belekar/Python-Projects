@@ -1,6 +1,6 @@
 # 🐍 Python Projects Portfolio
 
-![Project Banner](Banner.png)
+![Project Banner](Banner.svg)
 
 A Collection of **Python Projects** built while Learning and Practicing **Python Programming**, **Object-Oriented Programming (OOP)**, **GUI Development**, **APIs**, **Automation**, **File Handling**, and **Game Development**.
 
